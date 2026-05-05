@@ -34,7 +34,9 @@ h1, h2 {
     text-align:center;
 }
 #inicio p {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
     font-size: 30px;
+    color: #7f532a;
     margin: 20px 0;
 }
 .portada {
