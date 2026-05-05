@@ -30,10 +30,11 @@ h1, h2 {
     text-align: center;
 }
 #inicio h1{
+    font-size: 50px;
     text-align:center;
 }
 #inicio p {
-    font-size: 25px;
+    font-size: 30px;
     margin: 20px 0;
 }
 .portada {
@@ -45,7 +46,8 @@ h1, h2 {
 
 .productos {
     display: flex;
-    justify-content: space-around;
+    justify-content:space-around;
+   
     }
 #productos h2{
         text-align: center;
