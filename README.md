@@ -1,12 +1,31 @@
 # Stile Milano
 
-Proyecto de Frontend desarrollado con HTML y CSS.
+Proyecto web realizado como entrega final del curso de Front End.
 
-Es una página web de una tienda de ropa femenina, que incluye:
-- Sección de inicio
-- Tendencias
-- Contacto
+## Descripción
 
-Se utilizó flexbox para la organización del contenido y se incorporaron imágenes reales.
+Stile Milano es una página de moda inspirada en el estilo italiano.  
+El sitio incluye una sección de inicio, tendencias, contacto y un carrito de compras funcional.
 
-Desarrollado por SD
+## Funcionalidades
+
+- Catálogo de productos generado con JavaScript.
+- Carrito de compras.
+- Agregar productos al carrito.
+- Quitar productos del carrito.
+- Vaciar carrito.
+- Calcular el total de la compra.
+- Guardar el carrito en LocalStorage.
+- Mensajes con SweetAlert2.
+
+## Tecnologías utilizadas
+
+- HTML
+- CSS
+- JavaScript
+- SweetAlert2
+- Git y GitHub
+
+## Autora
+
+Stella Durante
