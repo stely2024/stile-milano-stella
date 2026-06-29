@@ -1,0 +1,151 @@
+body {
+    font-family: Arial;
+    margin: 0;
+    background-color: #f0e7db;
+}
+
+header {
+    text-align: center;
+    padding: 20px;
+}
+nav {
+    background-color: #c7b8a3;
+    justify-content: center;
+    display: flex;
+   
+}
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 15px;
+}
+section {
+    padding: 30px;
+}
+h1, h2 {
+    color: #7f532a
+}
+
+#inicio {
+    text-align: center;
+}
+#inicio h1{
+    font-size: 50px;
+    text-align:center;
+}
+#inicio p {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 30px;
+    color: #7f532a;
+    margin: 20px 0;
+}
+.portada {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+}
+
+
+.productos {
+    display: flex;
+    justify-content:space-around;
+   
+    }
+#productos h2{
+        text-align: center;
+    }
+
+.card {
+    background-color: white;
+    padding: 10px;
+    width: 260px;
+    text-align: center;
+}
+.card img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+}
+#contacto {
+    text-align: center;
+}
+.cajas-contacto {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+.caja {
+    border: 1px solid #c9a39a;
+    width: 300px;
+    padding: 15px;
+    margin: 10px;
+    text-align: center;
+}
+.contenedor-formulario {
+    width: 300px;
+    margin: 30px auto;
+    
+}
+.contenedor-formulario h3{
+    text-align: center;
+}
+
+form {
+    display: flex;
+    flex-direction: column;  
+}
+
+input, textarea {
+    margin-bottom: 15px;
+    padding: 10px;
+}
+
+/* carrito*/
+
+#lista-productos,
+#items-carrito {
+    list-style: none;
+    padding: 0;
+}
+
+#lista-productos li,
+#items-carrito li {
+    margin: 12px 0;
+}
+
+button {
+    background-color: #7f532a;
+    color: white;
+    border: none;
+    padding: 6px 12px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #5f3e1f;
+}
+
+#carrito {
+    background-color: white;
+    width: 400px;
+    padding: 20px;
+    border-radius: 10px;
+}
+#tienda {
+    width: 450px;
+    margin: 0 auto;
+}
+
+#carrito {
+    width: 450px;
+    margin: 30px auto;
+}
+
+
+
+
+
+
+
+

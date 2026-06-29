@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+   <header>
+      <h1>Stile Milano</h1>
+    <nav>
+        <a href="#inicio">Inicio</a>
+        <a href="#productos">Tendencias</a>
+        <a href="#contacto">Contacto</a>
+    </nav>
+</header>
+
+<section id="inicio">
+    <img src="https://plus.unsplash.com/premium_photo-1664202526559-e21e9c0fb46a?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D " class="portada">
+    <p>Descubrí nuestra colección inspirada en el estilo italiano</p>
+ </section>   
+   
+ <section id="productos">
+    <h2>Tendencias 2026</h2>
+
+    <div class="productos">
+
+        <div class="card">
+            <img src="https://images.openai.com/thumbnails/url/X6zCn3icu9mUUVJSUGylr5-al1xUWVCSmqJbkpRnoJdeXJJYkpmsl5yfq1-ckV9QkJmXbl9oC5SzcvRLsXRPDowP8fN38srOi3c2dM0szfXzjvDMD863LPELc68qM8kL86kwzks0T8kI0LXIKPRNNE1xisws8XVNLvWNzMwwdYxPDE7NcUsvzcgBALAcL5M" alt="vestido">
+            <h3>Vestido minimalista</h3>
+            <p>$25.000</p>
+        </div>
+
+        <div class="card">
+            <img src="https://images.openai.com/thumbnails/url/CEiGQHicDclhEoFAGADQE6nEtGrGGBmSaIqRqX_Z3Wqj9mt3JQ7lPm7D-_u-n0opkI6u0xaLFyhKRuraTrRSqlwxrGHe6LLiAKwtF938f84yJLaHj8N96Z4jDC4JMmSJIDD7c2K9U9p61JC3Qy6fNYe0ToFUk0ZilMQPxmrO9qIrIrsfm1GVo_5Ehb81DlCywd0pmMX7x3QdvpG_4YXsRtkl6wbhDknUI3NFfpa2P7c" alt="Blazer">
+            <h3>Blazer</h3>
+            <p>$30.000</p>
+        </div>
+
+        <div class="card">
+            <img src="https://images.openai.com/static-rsc-4/0jh_R0pCT_H0SK_OUUoU2YQRXVuhM1eAgrE6rpKNAGlKmCdPp0tFMX256glTpdEYkFhcKN22cS-Pu2Ww_CBEd6BnAx1WvQyTZsTfREU98bYoJiQcllZOwClLx-OyTiu2HpcNao0phY_FIS-dJlFIoaghtOU_Ch5STOlPtxcCM35Y7lOwgNwBpX0mltf2c_FQ?purpose=fullsize" alt="pantalón">
+            <h3>Pantalón</h3>
+            <p>$20.000</p>
+        </div>
+
+    </div>
+
+
+</section>
+
+<section id="tienda">
+
+    <h2>Productos disponibles</h2>
+
+    <ul id="lista-productos"></ul>
+</section>
+
+<section id="carrito">
+    <h2>Carrito de compras🛒</h2>
+    <p>Cantidad de productos: <span id="cantidad-carrito">0</span></p>
+    <ul id="items-carrito"></ul>
+    <h3>Total: <span id="total-carrito">$0</span></h3>
+    <button id="btn-vaciar">Vaciar carrito</button>
+    <button id="btn-pagar">Finalizar compra</button>
+    
+</section>
+
+<section id="contacto">
+    <h2>Contacto</h2>
+    <div class="cajas-contacto">
+
+        
+        <div class="caja">
+            <h3>Llamanos</h3>
+            <p><strong> 1234-1234</strong></p>
+            <p>De lunes a viernes de 08:00 a 17:00 hs</p>
+            
+        </div>
+        <div class="caja">
+            <h3>Chatea con nosotros</h3>
+            <p><strong>1112341234</strong> Atención al Cliente</p>
+                    
+        </div>
+    <div>
+    <div class="contenedor-formulario">
+        <h3>Escribinos</h3>
+    <form>
+        <label>Nombre:</label>
+        <input type="text">
+
+        <label>Email:</label>
+        <input type="email">
+
+        <label>Mensaje:</label>
+        <textarea></textarea>
+
+        <button type="submit">Enviar</button>
+    </form>
+    </div>
+</section>
+<footer>
+    <p>2026 Stile Milano - SD</p>
+    </footer>
+    
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <script src="script.js"></script>
+</body>
+</html>
